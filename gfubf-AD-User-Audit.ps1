@@ -12,6 +12,11 @@
     1.0.0
 #>
 
+# ==================================================
+# Cada parte abaixo já está comentada com sua funcionalidade.
+# ==================================================
+
+
 [CmdletBinding(DefaultParameterSetName = "Single")]
 
 param(
